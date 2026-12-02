@@ -18,6 +18,12 @@
   --ink-muted: #525b76;
 }
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;

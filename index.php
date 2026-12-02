@@ -127,7 +127,7 @@ if ($initialCertInput !== '') {
     </script>
     <link rel="stylesheet" href="<?= e($basePrefix . 'assets/css/app.css') ?>">
 </head>
-<body class="glad-pattern-bg min-h-screen flex flex-col font-sans text-[#1b2238]">
+<body class="glad-pattern-bg min-h-screen flex flex-col font-sans text-[#1b2238] overflow-x-clip">
 
     <!-- Top Tri-Color Certificate Sash -->
     <div class="glad-tri-stripe" aria-hidden="true"></div>
@@ -135,7 +135,7 @@ if ($initialCertInput !== '') {
     <!-- Top Navigation Bar -->
     <header class="bg-navy text-white border-b border-gold/40 shadow-md">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
-            <a href="<?= e($basePrefix . 'index.php') ?>" class="flex items-center gap-3.5 group glad-focus rounded-lg">
+            <a href="<?= e($basePrefix . 'index.php') ?>" class="flex items-center gap-3 sm:gap-3.5 min-w-0 flex-1 group glad-focus rounded-lg">
                 <span class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-cream p-1 shadow-md ring-2 ring-gold/70 flex items-center justify-center transition-transform group-hover:scale-105">
                     <img src="<?= e($basePrefix . 'assets/img/logo_round.png') ?>" alt="<?= e($academyName) ?> Logo" class="w-full h-full object-contain rounded-full">
                 </span>
@@ -148,15 +148,6 @@ if ($initialCertInput !== '') {
                     </span>
                 </div>
             </a>
-
-            <nav aria-label="Portal Navigation" class="shrink-0 flex items-center gap-3">
-                <a href="<?= e($basePrefix . 'admin/login.php') ?>" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white/90 hover:text-white bg-navy-dark/70 hover:bg-navy-dark border border-white/20 transition-colors glad-focus">
-                    <svg class="w-3.5 h-3.5 text-gold-bright" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-                    </svg>
-                    <span>Admin Portal</span>
-                </a>
-            </nav>
         </div>
     </header>
 
@@ -202,7 +193,6 @@ if ($initialCertInput !== '') {
                                         placeholder="e.g. GSUM/00019/2026"
                                         autocomplete="off"
                                         spellcheck="false"
-                                        aria-describedby="certFormatHint"
                                         class="w-full h-12 sm:h-13 pl-4 pr-10 rounded-xl border-2 border-cream-border bg-cream focus:bg-white focus:border-navy focus:ring-4 focus:ring-navy/10 outline-none text-sm sm:text-base font-bold uppercase tracking-wider text-navy placeholder:font-medium placeholder:normal-case placeholder:tracking-normal placeholder:text-slate-400 transition-all"
                                     >
                                     <button
@@ -246,13 +236,6 @@ if ($initialCertInput !== '') {
                                 </div>
                             </div>
                         </div>
-
-                        <p id="certFormatHint" class="text-xs text-[#525b76] flex flex-wrap items-center gap-x-3 gap-y-1 pt-1">
-                            <span class="font-semibold text-navy">Accepted study center formats:</span>
-                            <span><code class="px-1.5 py-0.5 rounded bg-cream-soft border border-cream-border text-navy font-semibold">GSUM/.../2026</code> Umuahia</span>
-                            <span><code class="px-1.5 py-0.5 rounded bg-cream-soft border border-cream-border text-navy font-semibold">GSNNE/.../2026</code> Nnewi</span>
-                            <span><code class="px-1.5 py-0.5 rounded bg-cream-soft border border-cream-border text-navy font-semibold">GSOW/.../2026</code> Owerri</span>
-                        </p>
                     </form>
                 </div>
             </div>
@@ -490,13 +473,12 @@ if ($initialCertInput !== '') {
                 </div>
 
                 <div class="space-y-2 text-xs text-white/85 md:text-right">
-                    <p class="font-bold uppercase tracking-wider text-gold-bright">Official Website &amp; Centers</p>
+                    <p class="font-bold uppercase tracking-wider text-gold-bright">Official Website</p>
                     <p>
                         <a href="<?= e($websiteHref) ?>" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/60 hover:text-gold-bright transition-colors">
                             <?= e($academyWebsite) ?>
                         </a>
                     </p>
-                    <p class="text-white/75">Umuahia (GSUM) · Nnewi (GSNNE) · Owerri (GSOW)</p>
                 </div>
             </div>
 
