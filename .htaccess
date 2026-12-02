@@ -1,0 +1,19 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct web access to sensitive folders and files
+    RewriteRule ^(\.env|\.git|composer\.(json|lock)|config/|database/|src/|storage/|vendor/) - [F,L]
+
+    # Clean QR verification URLs: /v/GSUM/00019/2026 -> verify.php?cert=GSUM/00019/2026
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^v/(.+)$ verify.php?cert=$1&method=qr [L,QSA,B]
+</IfModule>
+
+<FilesMatch "\.(env|sql|md|json|lock|log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>

@@ -1,0 +1,113 @@
+{
+  "svg_viewBox": [
+    2970,
+    2100
+  ],
+  "page_mm": [
+    297,
+    210
+  ],
+  "png_px_300dpi": [
+    3508,
+    2480
+  ],
+  "note": "x,y,w,h are SVG units (0.1 mm); *_mm in millimetres; *_px on the 3508x2480 PNG; y is the top of the box",
+  "fields": {
+    "certificate_no_top": {
+      "x": 2510,
+      "y": 214,
+      "w": 290,
+      "h": 46,
+      "align": "left",
+      "note": "after the \"CERTIFICATE NO.\" label, Montserrat 800, 32px, #e0561c",
+      "x_mm": 251.0,
+      "y_mm": 21.4,
+      "w_mm": 29.0,
+      "h_mm": 4.6,
+      "x_px": 2965,
+      "y_px": 253,
+      "w_px": 343,
+      "h_px": 54
+    },
+    "student_name": {
+      "x": 1080,
+      "y": 915,
+      "w": 1500,
+      "h": 120,
+      "align": "center",
+      "note": "Playfair Display 800, 118px, letter-spacing 8, #f26a2e, UPPERCASE; shrink to fit",
+      "x_mm": 108.0,
+      "y_mm": 91.5,
+      "w_mm": 150.0,
+      "h_mm": 12.0,
+      "x_px": 1276,
+      "y_px": 1081,
+      "w_px": 1772,
+      "h_px": 142
+    },
+    "course_name": {
+      "x": 1000,
+      "y": 1180,
+      "w": 1660,
+      "h": 100,
+      "align": "center",
+      "note": "inside navy bar, Montserrat 800, 70px, letter-spacing 8, #ffe800, UPPERCASE",
+      "x_mm": 100.0,
+      "y_mm": 118.0,
+      "w_mm": 166.0,
+      "h_mm": 10.0,
+      "x_px": 1181,
+      "y_px": 1394,
+      "w_px": 1961,
+      "h_px": 118
+    },
+    "date_awarded": {
+      "x": 1080,
+      "y": 1330,
+      "w": 1500,
+      "h": 75,
+      "align": "center",
+      "note": "Playfair Display Italic 600, 58px, #1f1f8a, e.g. \"Awarded this 30th day of November, 2026\"",
+      "x_mm": 108.0,
+      "y_mm": 133.0,
+      "w_mm": 150.0,
+      "h_mm": 7.5,
+      "x_px": 1276,
+      "y_px": 1571,
+      "w_px": 1772,
+      "h_px": 89
+    },
+    "qr_code": {
+      "x": 1685,
+      "y": 1488,
+      "w": 290,
+      "h": 290,
+      "align": "center",
+      "note": "QR to verify URL, navy #1f1f8a on white, error correction H",
+      "x_mm": 168.5,
+      "y_mm": 148.8,
+      "w_mm": 29.0,
+      "h_mm": 29.0,
+      "x_px": 1990,
+      "y_px": 1758,
+      "w_px": 343,
+      "h_px": 343
+    },
+    "certificate_no_bottom": {
+      "x": 1712,
+      "y": 1884,
+      "w": 290,
+      "h": 40,
+      "align": "left",
+      "note": "after \"Certificate No: \", Montserrat 800, 32px, #e0561c",
+      "x_mm": 171.2,
+      "y_mm": 188.4,
+      "w_mm": 29.0,
+      "h_mm": 4.0,
+      "x_px": 2022,
+      "y_px": 2225,
+      "w_px": 343,
+      "h_px": 47
+    }
+  }
+}
